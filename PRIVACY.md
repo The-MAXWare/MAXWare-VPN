@@ -21,6 +21,7 @@ When the VPN is on, your traffic goes through the server you selected. **The ope
 - VPN service: create the tunnel.
 - Notifications: show connection status, speed and the disconnect button.
 - Foreground service: keep the VPN running.
+- Install unknown apps: used only to install an update that you download inside the app.
 
 ## Contact
 Telegram: https://t.me/maxware_vpn

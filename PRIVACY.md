@@ -11,6 +11,7 @@ No accounts, no ads, no analytics or tracking SDKs, and no logging of the websit
 ## Network connections the app makes
 - **MAXWare server list and update check:** the app downloads the list of built-in servers and checks for new versions. Like any web request, the server operator can see your IP address.
 - **Your subscription links:** the app downloads them directly from the provider you entered.
+- **App update:** if you choose to update inside the app, the app downloads the APK from GitHub and opens the Android installer.
 - **Connection test:** while connected, the app requests a small test page from Google (gstatic.com) through the VPN to measure delay.
 
 ## Your traffic

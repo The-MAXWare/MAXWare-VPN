@@ -1,0 +1,28 @@
+name: Build MAXWare VPN
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip project
+        run: unzip -o MAXWare-VPN.zip
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.11.1" }
+      - name: Download Xray core
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh release download --repo 2dust/AndroidLibXrayLite --pattern libv2ray.aar --dir app/libs
+      - name: Prepare signing key
+        env: { KS_B64: "${{ secrets.KEYSTORE_B64 }}" }
+        run: echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/max.jks"
+      - name: Build APK
+        env: { KS_PATH: "${{ runner.temp }}/max.jks", KS_PASS: "${{ secrets.KS_PASS }}", API_BASE: "${{ secrets.API_BASE }}" }
+        run: gradle assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MAXWare-VPN-apk
+          path: app/build/outputs/apk/debug/*.apk

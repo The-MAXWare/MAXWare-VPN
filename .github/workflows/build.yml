@@ -22,7 +22,7 @@ jobs:
         env: { KS_B64: "${{ secrets.KEYSTORE_B64 }}" }
         run: echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/max.jks"
       - name: Build APK
-        env: { KS_PATH: "${{ runner.temp }}/max.jks", KS_PASS: "${{ secrets.KS_PASS }}", API_BASE: "${{ secrets.API_BASE }}", APP_VERSION: "${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || '1.0.0' }}" }
+        env: { KS_PATH: "${{ runner.temp }}/max.jks", KS_PASS: "${{ secrets.KS_PASS }}", API_BASE: "${{ secrets.API_BASE }}", APP_VERSION: "${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || '1.0.1' }}" }
         run: gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:

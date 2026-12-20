@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 Beta
+- Flags for all countries in the VPN server list (public-domain flag images added at build time).
+- Update download uses the Android download manager (no install permission), to avoid Play Protect warnings.
+- Importing a subscription from the clipboard no longer crashes silently: errors are caught, and if the app ever closes unexpectedly it offers a crash report on the next launch.
+
 ## 1.0.1 Beta
 - Update download and install inside the app, with a progress bar.
 - "Import from clipboard" now detects subscription links and creates a subscription automatically.

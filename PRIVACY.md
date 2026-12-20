@@ -11,7 +11,7 @@ No accounts, no ads, no analytics or tracking SDKs, and no logging of the websit
 ## Network connections the app makes
 - **MAXWare server list and update check:** the app downloads the list of built-in servers and checks for new versions. Like any web request, the server operator can see your IP address.
 - **Your subscription links:** the app downloads them directly from the provider you entered.
-- **App update:** if you choose to update inside the app, the app downloads the APK from GitHub and opens the Android installer.
+- **App update:** if you choose to update inside the app, the Android download manager downloads the APK from GitHub to your Downloads folder.
 - **Connection test:** while connected, the app requests a small test page from Google (gstatic.com) through the VPN to measure delay.
 
 ## Your traffic
@@ -22,7 +22,6 @@ When the VPN is on, your traffic goes through the server you selected. **The ope
 - VPN service: create the tunnel.
 - Notifications: show connection status, speed and the disconnect button.
 - Foreground service: keep the VPN running.
-- Install unknown apps: used only to install an update that you download inside the app.
 
 ## Contact
 Telegram: https://t.me/maxware_vpn

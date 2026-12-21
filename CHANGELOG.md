@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+- Material 3 Expressive 1.5.0 (stable): new theme, spring motion and shape morphing across every screen.
+- Short navigation bar, navigation rail on wide screens, floating toolbar on the Config page.
+- Server list and config editor open with container transforms; the editor is now full screen.
+- Undo after deleting a config; messages show as snackbars.
+- Widget and Quick Settings tile show the connection state; the widget can be widened.
+- Animations now also turn off with the system "remove animations" setting.
+- Build: compileSdk 37.1, AGP 9.4, Gradle 9.6, Kotlin 2.4.21.
+
 ## 1.0.3 Beta
 - Custom app color: pick a color or type a hex code, or keep using the phone's dynamic color.
 - Per-app VPN: app icons, clearer modes, and ticking an app now turns the VPN off for it right away.

@@ -14,7 +14,9 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
-        with: { gradle-version: "8.11.1" }
+        with: { gradle-version: "9.6.0" }
+      - name: Install Android SDK 37.1
+        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37.1" > /dev/null
       - name: Download Xray core
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release download --repo 2dust/AndroidLibXrayLite --pattern libv2ray.aar --dir app/libs

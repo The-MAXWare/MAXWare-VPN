@@ -6,7 +6,7 @@
 
 Material 3 Expressive design · Dynamic color · Light and dark themes
 
-[Telegram channel](https://t.me/maxware_vpn)
+[Telegram channel](https://t.me/VPN_MAXWare)
 
 </div>
 

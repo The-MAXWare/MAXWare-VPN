@@ -24,4 +24,4 @@ When the VPN is on, your traffic goes through the server you selected. **The ope
 - Foreground service: keep the VPN running.
 
 ## Contact
-Telegram: https://t.me/maxware_vpn
+Telegram: https://t.me/VPN_MAXWare

@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.3 Beta
+- Custom app color: pick a color or type a hex code, or keep using the phone's dynamic color.
+- Per-app VPN: app icons, clearer modes, and ticking an app now turns the VPN off for it right away.
+- New Telegram channel link.
+- Subscriptions imported from the clipboard are named "Import sub".
+- The subscription card shows the service name (from the provider, when sent) above the remaining data.
+- Quick Settings tile and widget connect the config selected on the Config page.
+- Fixed a crash when the VPN service was started with an invalid or missing config.
+- Built-in drawn flags for Ukraine and the United Kingdom, so they show even if the flag pack is missing.
+- The build log now prints how many flags were bundled.
+
 ## 1.0.2 Beta
 - Flags for all countries in the VPN server list (public-domain flag images added at build time).
 - Update download uses the Android download manager (no install permission), to avoid Play Protect warnings.

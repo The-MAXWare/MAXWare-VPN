@@ -27,6 +27,14 @@ jobs:
           mkdir -p app/src/main/assets/flags
           cp /tmp/flags/png100px/*.png app/src/main/assets/flags/
           echo "Flags bundled: $(ls app/src/main/assets/flags | wc -l)"
+      - name: Download Persian font (Vazirmatn)
+        continue-on-error: true
+        run: |
+          git clone --depth 1 https://github.com/rastikerdar/vazirmatn.git /tmp/vazir
+          for w in Regular Medium Bold; do
+            cp "/tmp/vazir/fonts/ttf/Vazirmatn-$w.ttf" "app/src/main/res/font/vazirmatn_$(echo $w | tr 'A-Z' 'a-z').ttf"
+          done
+          ls app/src/main/res/font
       - name: Prepare signing key
         env: { KS_B64: "${{ secrets.KEYSTORE_B64 }}" }
         run: echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/max.jks"
